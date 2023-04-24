@@ -1,1 +1,10 @@
-# # Welcome to the StartupHome wiki!
+<div dir="rtl">
+
+سلام دنیا
+
+مرحبا العالم
+
+שלום בעולם
+
+ہیلو دنیا
+</div>
